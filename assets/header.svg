@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 104" width="920" height="104" role="img" aria-label="Sdnaa2 — Backend &amp; Systems">
+  <style>
+    @keyframes blinkCursor {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0.1; }
+    }
+    @keyframes scanLine {
+      0% { transform: translateX(-240px); opacity: 0; }
+      15% { opacity: 0.9; }
+      85% { opacity: 0.9; }
+      100% { transform: translateX(920px); opacity: 0; }
+    }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.3; }
+    }
+    .cursor { animation: blinkCursor 1.1s steps(1, end) infinite; }
+    .scan { animation: scanLine 5.8s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
+    .dot { animation: pulseDot 2.4s ease-in-out infinite; }
+  </style>
+
+  <!-- Obsidian Frame -->
+  <rect x="0" y="0" width="920" height="104" fill="#09090b"/>
+  <rect x="1.5" y="1.5" width="917" height="101" fill="none" stroke="#27272a" stroke-width="1.5"/>
+  <rect x="1.5" y="1.5" width="6" height="101" fill="#dc2626"/>
+
+  <!-- Subtle animated crimson scan beam -->
+  <rect class="scan" x="0" y="1.5" width="220" height="2.5" fill="#ef4444"/>
+
+  <!-- Handle + blinking pixel cursor -->
+  <text x="28" y="54" fill="#fafafa" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="28" font-weight="700" letter-spacing="2">
+    @Sdnaa2
+  </text>
+  <rect class="cursor" x="172" y="31" width="11" height="25" fill="#ef4444"/>
+
+  <!-- Minimal technical focus line -->
+  <text x="28" y="81" fill="#a1a1aa" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="12.5" letter-spacing="1.4">
+    BACKEND &amp; SYSTEMS  ·  DISTRIBUTED SERVICES  ·  LINUX
+  </text>
+
+  <!-- Subtle right-side geometric indicator -->
+  <rect x="760" y="37" width="132" height="30" fill="#18181b" stroke="#27272a" stroke-width="1.2"/>
+  <rect class="dot" x="774" y="48" width="8" height="8" fill="#ef4444"/>
+  <text x="791" y="56" fill="#d4d4d8" font-family="'DejaVu Sans Mono', Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.4">
+    ONLINE
+  </text>
+</svg>
